@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { ThemeProvider } from "@/context/ThemeContext";
 import { AuthProvider, useAuth } from "@/context/AuthContext";
 import { MainLayout } from "@/layouts/MainLayout";
+import { Cursor } from "./components/Cursor";
 import Home from "./pages/Home";
 import Explore from "./pages/Explore";
 import Following from "./pages/Following";
@@ -169,6 +170,7 @@ const App = () => (
         <TooltipProvider>
           <Toaster />
           <Sonner />
+          <Cursor />
           <BrowserRouter>
             <AppRoutes />
           </BrowserRouter>
